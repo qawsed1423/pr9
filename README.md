@@ -2,7 +2,7 @@
 Запуск  
 setx DB_DSN "postgres://postgres:pass@localhost:5432/pr9?sslmode=disable"
 
-go run .\cmd\server  
+go run .\cmd\api
 # Практическое занятие №9
 Реализация регистрации и входа пользователей. Хэширование паролей с bcrypt
 # Примеры curl: 
