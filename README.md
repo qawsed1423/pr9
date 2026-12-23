@@ -1,6 +1,7 @@
 # Сделал: Крылов М А ЭФМО-02-26   
 Запуск  
 setx DB_DSN "postgres://postgres:pass@localhost:5432/pr9?sslmode=disable"
+
 go run .\cmd\server  
 # Практическое занятие №9
 Реализация регистрации и входа пользователей. Хэширование паролей с bcrypt
